@@ -1,0 +1,24 @@
+docs/PRD.md
+  s_3992d8bc461566::t_5177099c7c629d 1-282
+PLANO.md
+  s_3992d8bc461566::t_f26dfadbcdb8c2 116
+  s_3992d8bc461566::t_6e0a6a5c76fc83 117
+  s_3992d8bc461566::t_cae9eeb246aa84 118
+  s_3992d8bc461566::t_4e22b78f596f6d 119
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "320779c1b2d93760077344190c88f8802efc4222",
+  "prompts": {},
+  "sessions": {
+    "s_3992d8bc461566": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "822c2cd6-a3d4-454b-957e-ff12bd05e80e",
+        "model": "unknown"
+      },
+      "human_author": "Carolina Marques <carolina.marques@192.168.0.9>"
+    }
+  }
+}
