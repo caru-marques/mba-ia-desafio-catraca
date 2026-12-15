@@ -1,0 +1,19 @@
+features/F3-tickets/reports/report-1.md
+  s_9dac38d73c1d59::t_08714081fd45c1 1-180
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "3852d2bba6f71739be6ec61656ade65f1daa339a",
+  "prompts": {},
+  "sessions": {
+    "s_9dac38d73c1d59": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "19003159-dc3a-4e14-b0e9-39346674457f",
+        "model": "deepseek-v4-pro-claude"
+      },
+      "human_author": "Carolina Marques <carolina.marques@192.168.0.9>"
+    }
+  }
+}
