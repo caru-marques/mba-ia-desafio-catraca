@@ -2,6 +2,7 @@ import { pool } from '../db';
 import {
   countOccupiedSeats,
   EventRow,
+  findEventById,
   listPublishedEvents,
   PublicEvent,
   toPublicEvent,
@@ -218,13 +219,23 @@ export async function purchaseTicket(input: PurchaseInput): Promise<TicketRow> {
 /**
  * Aplica a decisão do gateway no ingresso (R08): aprovado → `confirmed`;
  * recusado → `declined` (e a vaga é liberada, pois a contagem só considera
- * `pending` + `confirmed`). O `WHERE status = 'pending'` é o guard que prepara
- * R11: um ingresso que já saiu de `pending` (ex.: cancelado por F7) não é alterado.
+ * `pending` + `confirmed`). Duas camadas de defesa para R11:
+ *
+ * 1. Revalida o evento (adicionado por F7): se o evento está `cancelled`, a
+ *    resposta tardia do gateway é ignorada por completo — nenhum status muda.
+ * 2. Guarda atômica `WHERE status = 'pending'`: após o cancelamento nenhum
+ *    ingresso está `pending`, então o callback tardio não casa com linha alguma.
  */
 export async function applyGatewayDecision(
   ticketId: string,
   approved: boolean,
 ): Promise<void> {
+  const ticket = await findTicketById(ticketId);
+  if (!ticket) return;
+
+  const event = await findEventById(ticket.event_id);
+  if (!event || event.status === 'cancelled') return; // resposta tardia ignorada (R11)
+
   const status: TicketStatus = approved ? 'confirmed' : 'declined';
   await pool.query(
     `UPDATE tickets SET status = $1, updated_at = now()

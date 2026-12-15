@@ -52,7 +52,7 @@ export interface EventUpdate {
   priceCents?: number;
 }
 
-const EVENT_COLUMNS =
+export const EVENT_COLUMNS =
   'id, organizer_id, name, starts_at, location, capacity, price_cents, status, created_at, published_at, cancelled_at';
 
 export function toPublicEvent(row: EventRow): PublicEvent {
@@ -165,15 +165,6 @@ export async function updateEventRow(
 export async function publishEventRow(id: string): Promise<EventRow> {
   const { rows } = await pool.query<EventRow>(
     `UPDATE events SET status = 'published', published_at = now() WHERE id = $1 RETURNING ${EVENT_COLUMNS}`,
-    [id],
-  );
-  return rows[0];
-}
-
-/** publicado → cancelado. Define `cancelled_at`. */
-export async function cancelEventRow(id: string): Promise<EventRow> {
-  const { rows } = await pool.query<EventRow>(
-    `UPDATE events SET status = 'cancelled', cancelled_at = now() WHERE id = $1 RETURNING ${EVENT_COLUMNS}`,
     [id],
   );
   return rows[0];
