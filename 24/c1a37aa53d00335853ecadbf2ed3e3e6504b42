@@ -1,0 +1,75 @@
+apps/web/src/session.tsx
+  s_d1b8d8f1b94192::t_10d85a7fca461c 1-66
+apps/api/src/routes/auth.ts
+  s_d1b8d8f1b94192::t_380619cb8296b4 12
+apps/api/Dockerfile
+  s_d1b8d8f1b94192::t_04bc232e63e976 16
+apps/web/src/api.ts
+  s_d1b8d8f1b94192::t_ad3a4a699cf4ad 1-48
+apps/web/src/pages/Storefront.tsx
+  s_d1b8d8f1b94192::t_acfc4006916eb2 1-73
+PLANO.md
+  s_3d078232b23289::t_52cf595dff9bfe 132-137
+  s_d1b8d8f1b94192::t_fb5eaf313b1f35 141
+apps/web/src/pages/Login.tsx
+  s_d1b8d8f1b94192::t_0e9c2011a4c6e3 1-68
+apps/web/src/pages/Organizer.tsx
+  s_d1b8d8f1b94192::t_4b2d0f360303b2 1-195
+apps/web/nginx.conf
+  s_d1b8d8f1b94192::t_621ecf5d35a54a 6-24
+apps/api/src/routes/events.ts
+  s_d1b8d8f1b94192::t_fae561b079fb7f 1-192
+apps/api/src/middleware/auth.ts
+  s_d1b8d8f1b94192::t_057af1b68c40b3 3
+apps/web/src/pages/EventManage.tsx
+  s_d1b8d8f1b94192::t_74b15202998ccc 1-235
+apps/api/test/events.test.ts
+  s_d1b8d8f1b94192::t_959575d4155cc2 1-408
+apps/web/src/router.ts
+  s_d1b8d8f1b94192::t_bf41fa00beecf1 1-22
+apps/web/src/index.css
+  s_d1b8d8f1b94192::t_4ad7681d6e156d 4,17-18,21-180
+features/F2-events/plan.md
+  s_d1b8d8f1b94192::t_78a3ea574b988e 1-44
+apps/web/src/StatusLabel.tsx
+  s_d1b8d8f1b94192::t_12be1b6eb535de 1-9
+apps/api/src/lib/events.ts
+  s_d1b8d8f1b94192::t_7a22f48803bafa 1-180
+apps/web/src/format.ts
+  s_d1b8d8f1b94192::t_bf36a275e297be 1-19
+features/F2-events/spec.md
+  s_d1b8d8f1b94192::t_613da893fe20cc 1-104
+features/F2-events/contract.md
+  s_d1b8d8f1b94192::t_f57998b4e9a9c5 1-162
+apps/web/src/App.tsx
+  s_d1b8d8f1b94192::t_ff63c0ab9512f0 1-7,10-12,15-24
+  s_d1b8d8f1b94192::t_1423685054311c 25
+apps/api/src/app.ts
+  s_d1b8d8f1b94192::t_e3b9224cce5a87 6,13
+apps/api/vitest.config.ts
+  s_d1b8d8f1b94192::t_52b4f386f5ed80 1-10
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "24c1a37aa53d00335853ecadbf2ed3e3e6504b42",
+  "prompts": {},
+  "sessions": {
+    "s_3d078232b23289": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "9443793f-dfbb-459f-9fd3-30602d0928bd",
+        "model": "deepseek-v4-pro-claude"
+      },
+      "human_author": "Carolina Marques <carolina.marques@192.168.0.9>"
+    },
+    "s_d1b8d8f1b94192": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "3765b054-c57c-4d9d-ab8a-1fc1de7431c4",
+        "model": "deepseek-v4-pro-claude"
+      },
+      "human_author": "Carolina Marques <carolina.marques@192.168.0.9>"
+    }
+  }
+}
