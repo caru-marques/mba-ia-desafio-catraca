@@ -15,6 +15,15 @@ interface Event {
   status: string;
 }
 
+interface Dashboard {
+  confirmed: number;
+  pending: number;
+  checkedIn: number;
+  availableSeats: number;
+  revenueCents: number;
+  refunded: number;
+}
+
 export function EventManage({ eventId }: { eventId: string }) {
   const { user, loading } = useSession();
   const [event, setEvent] = useState<Event | null>(null);
@@ -28,6 +37,7 @@ export function EventManage({ eventId }: { eventId: string }) {
   const [price, setPrice] = useState('');
   const [checkinCode, setCheckinCode] = useState('');
   const [checkinMessage, setCheckinMessage] = useState('');
+  const [dashboard, setDashboard] = useState<Dashboard | null>(null);
 
   async function load() {
     try {
@@ -38,12 +48,24 @@ export function EventManage({ eventId }: { eventId: string }) {
       setLocation(res.event.location);
       setCapacity(String(res.event.capacity));
       setPrice((res.event.priceCents / 100).toFixed(2));
+      void loadDashboard();
     } catch (err) {
       setError(
         err instanceof ApiError && err.status === 403
           ? 'Você não tem acesso a este evento.'
           : 'Evento não encontrado.',
       );
+    }
+  }
+
+  async function loadDashboard() {
+    try {
+      const res = await api<{ dashboard: Dashboard }>(
+        `/organizer/events/${eventId}/dashboard`,
+      );
+      setDashboard(res.dashboard);
+    } catch {
+      setDashboard(null);
     }
   }
 
@@ -71,6 +93,7 @@ export function EventManage({ eventId }: { eventId: string }) {
       });
       setEvent(res.event);
       setMessage('Alterações salvas.');
+      void loadDashboard();
     } catch (err) {
       if (err instanceof ApiError && err.status === 409) {
         setError('Não é possível reduzir a lotação abaixo das vagas ocupadas.');
@@ -89,6 +112,7 @@ export function EventManage({ eventId }: { eventId: string }) {
       const res = await post<{ event: Event }>(`/organizer/events/${eventId}/publish`, {});
       setEvent(res.event);
       setMessage('Evento publicado.');
+      void loadDashboard();
     } catch {
       setError('Transição inválida.');
     }
@@ -101,6 +125,7 @@ export function EventManage({ eventId }: { eventId: string }) {
       const res = await post<{ event: Event }>(`/organizer/events/${eventId}/cancel`, {});
       setEvent(res.event);
       setMessage('Evento cancelado.');
+      void loadDashboard();
     } catch {
       setError('Transição inválida.');
     }
@@ -265,8 +290,20 @@ export function EventManage({ eventId }: { eventId: string }) {
         {checkinMessage && <p className="checkin-message">{checkinMessage}</p>}
       </section>
 
-      <section className="placeholder">
-        <p>Painel chega na próxima fase (F8).</p>
+      <section>
+        <h3>Painel</h3>
+        {dashboard ? (
+          <ul className="dashboard">
+            <li>Confirmados: <strong>{dashboard.confirmed}</strong></li>
+            <li>Pendentes: <strong>{dashboard.pending}</strong></li>
+            <li>Check-ins: <strong>{dashboard.checkedIn}</strong></li>
+            <li>Vagas disponíveis: <strong>{dashboard.availableSeats}</strong></li>
+            <li>Receita: <strong>{formatPrice(dashboard.revenueCents)}</strong></li>
+            <li>Estornados: <strong>{dashboard.refunded}</strong></li>
+          </ul>
+        ) : (
+          <p>Carregando painel…</p>
+        )}
       </section>
     </main>
   );
