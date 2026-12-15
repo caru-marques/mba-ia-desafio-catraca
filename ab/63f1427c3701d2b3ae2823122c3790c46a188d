@@ -1,0 +1,23 @@
+features/F5-partner-api/reports/report-1.md
+  s_ad639382045206::t_d0bd9cc72b285e 1-187
+features/F6-checkin/reports/report-1.md
+  s_ad639382045206::t_8927ec000535eb 1-145
+features/F8-dashboard/reports/report-1.md
+  s_ad639382045206::t_58499130f720a4 1-165
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "ab63f1427c3701d2b3ae2823122c3790c46a188d",
+  "prompts": {},
+  "sessions": {
+    "s_ad639382045206": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "122b5688-d934-4d5a-ac0e-b75a66b2279f",
+        "model": "deepseek-v4-pro-claude"
+      },
+      "human_author": "Carolina Marques <carolina.marques@192.168.0.9>"
+    }
+  }
+}
