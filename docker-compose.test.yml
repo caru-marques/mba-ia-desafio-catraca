@@ -20,7 +20,7 @@ services:
     environment:
       DATABASE_URL: postgres://catraca:catraca@db-test:5432/catraca_test
       GATEWAY_URL: http://gateway-test:3002
-      API_CALLBACK_BASE: http://localhost:3001
+      API_CALLBACK_BASE: http://test-runner:3001
       PARTNER_API_KEY: catraca_partner_key_dev_123456
       JWT_SECRET: dev-jwt-secret-catraca
       PORT: 3001
