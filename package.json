@@ -1,0 +1,12 @@
+{
+  "name": "catraca",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Catraca — venda de ingressos para eventos pequenos (MVP em modo agente)",
+  "scripts": {
+    "up": "make up",
+    "down": "make down",
+    "gates": "make gates",
+    "seed": "make seed"
+  }
+}

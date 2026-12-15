@@ -1,0 +1,24 @@
+# Dependências
+node_modules/
+*/node_modules/
+package-lock.json
+*/package-lock.json
+
+# Build
+dist/
+build/
+*.tsbuildinfo
+
+# Ambiente local / segredos
+.env
+.env.*
+!.env.example
+*.local
+
+# Logs e temporários
+*.log
+.DS_Store
+tmp/
+
+# Dados locais
+data/
