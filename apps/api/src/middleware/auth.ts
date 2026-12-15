@@ -35,14 +35,16 @@ export async function authenticate(
 ): Promise<void> {
   const token = request.cookies?.[COOKIE_NAME];
   if (!token) {
-    return reply.code(401).send({ error: 'unauthorized' });
+    reply.code(401).send({ error: 'unauthorized' });
+    return;
   }
 
   let payload: TokenPayload;
   try {
     payload = verifyToken(token);
   } catch {
-    return reply.code(401).send({ error: 'unauthorized' });
+    reply.code(401).send({ error: 'unauthorized' });
+    return;
   }
 
   request.user = payload;
@@ -57,10 +59,12 @@ export async function requireOrganizer(
   reply: FastifyReply,
 ): Promise<void> {
   if (!request.user) {
-    return reply.code(401).send({ error: 'unauthorized' });
+    reply.code(401).send({ error: 'unauthorized' });
+    return;
   }
   if (request.user.role !== 'organizer') {
-    return reply.code(403).send({ error: 'forbidden' });
+    reply.code(403).send({ error: 'forbidden' });
+    return;
   }
 }
 
@@ -71,19 +75,28 @@ export async function requireOrganizer(
  * Usar após `authenticate` + `requireOrganizer`.
  */
 export async function requireEventOwner(
-  request: FastifyRequest<{ Params: { eventId: string } }>,
+  request: FastifyRequest,
   reply: FastifyReply,
 ): Promise<void> {
   if (!request.user) {
-    return reply.code(401).send({ error: 'unauthorized' });
+    reply.code(401).send({ error: 'unauthorized' });
+    return;
   }
 
-  const event = await findEventById(request.params.eventId);
+  const eventId = (request.params as { eventId?: string }).eventId;
+  if (!eventId) {
+    reply.code(404).send({ error: 'event_not_found' });
+    return;
+  }
+
+  const event = await findEventById(eventId);
   if (!event) {
-    return reply.code(404).send({ error: 'event_not_found' });
+    reply.code(404).send({ error: 'event_not_found' });
+    return;
   }
   if (event.organizer_id !== request.user.sub) {
-    return reply.code(403).send({ error: 'forbidden' });
+    reply.code(403).send({ error: 'forbidden' });
+    return;
   }
 
   request.event = event;
