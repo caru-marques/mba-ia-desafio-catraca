@@ -120,12 +120,12 @@ F4 ──► F7
 
 ### Fase 2 — Harness mínimo
 
-- [ ] `make up` sobe tudo a partir de clone limpo, aplica migrations e carrega seed, sem nenhum passo extra.
-- [ ] Seed **idempotente**: cria organizador A, organizador B e participante; roda de novo sem erro.
-- [ ] `make down` derruba tudo (nenhuma porta do produto responde, nenhum container do projeto fica).
-- [ ] `make gates` roda testes automatizados (unit + integração) e passa na main.
-- [ ] Modo padrão usa gateway simulado, sem chave real.
-- [ ] Credenciais e chave de parceiro documentadas no README.
+- [x] `make up` sobe tudo a partir de clone limpo, aplica migrations e carrega seed, sem nenhum passo extra.
+- [x] Seed **idempotente**: cria organizador A, organizador B e participante; roda de novo sem erro.
+- [x] `make down` derruba tudo (nenhuma porta do produto responde, nenhum container do projeto fica).
+- [x] `make gates` roda testes automatizados (unit + integração) e passa na main.
+- [x] Modo padrão usa gateway simulado, sem chave real.
+- [x] Credenciais e chave de parceiro documentadas no README.
 
 ### Fase 3 — Wave 1 (F1 + F4) em paralelo
 
