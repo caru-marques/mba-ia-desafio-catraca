@@ -170,6 +170,73 @@ button:hover {
   color: #b3261e;
 }
 
+.status-pending {
+  background: #fdf3d7;
+  color: #8a6d1a;
+}
+
+.status-confirmed {
+  background: #d9f2e2;
+  color: #0a7d33;
+}
+
+.status-declined {
+  background: #fbe4e4;
+  color: #b3261e;
+}
+
+.status-refunded {
+  background: #e8e8ee;
+  color: #555;
+}
+
+.soldout {
+  font-weight: 600;
+  color: #b3261e;
+}
+
+.seats {
+  color: #555;
+  font-size: 0.9rem;
+}
+
+.buy-form {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+  margin-top: 0.5rem;
+}
+
+.buy-form input {
+  padding: 0.4rem 0.55rem;
+  border: 1px solid #c9c9d1;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  width: 12rem;
+}
+
+.ticket-code {
+  font-family: ui-monospace, 'SF Mono', Menlo, monospace;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+}
+
+.tabs {
+  display: flex;
+  gap: 0.5rem;
+  margin: 1rem 0 0;
+}
+
+.tabs button {
+  background: #e8e8ee;
+  color: #1a1a1a;
+}
+
+.tabs button.active {
+  background: #0a66c2;
+  color: #fff;
+}
+
 .placeholder {
   margin-top: 1.5rem;
   padding: 0.75rem 1rem;
