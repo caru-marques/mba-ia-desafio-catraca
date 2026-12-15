@@ -148,10 +148,10 @@ F4 ──► F7
 
 ### Fase 6 — Wave 4 (F5 + F6 + F8) em paralelo
 
-- [ ] F5: spec, plan, contract (contrato fixo de 3 rotas, 401/422/404/409, X-Api-Key).
-- [ ] F6: spec, plan, contract (ordem exata das mensagens de R10).
-- [ ] F8: spec, plan, contract (números do painel de R12).
-- [ ] Implementar as três em paralelo (branches/worktrees), avaliar cada uma por agente separado, corrigir, PRs, merge.
+- [x] F5: spec, plan, contract (contrato fixo de 3 rotas, 401/422/404/409, X-Api-Key).
+- [x] F6: spec, plan, contract (ordem exata das mensagens de R10).
+- [x] F8: spec, plan, contract (números do painel de R12).
+- [x] Implementar as três em paralelo (branches/worktrees), avaliar cada uma por agente separado, corrigir, PRs, merge.
 
 ### Fase 7 — Wave 5 (F7 Cancelamento)
 
