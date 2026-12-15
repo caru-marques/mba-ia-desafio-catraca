@@ -1,0 +1,37 @@
+apps/api/src/lib/payments.ts
+  s_3d078232b23289::t_20e76aec32d303 1-111
+apps/api/src/routes/payments.ts
+  s_3d078232b23289::t_65ec213d0c42c3 1-39
+apps/api/test/gateway.integration.test.ts
+  s_3d078232b23289::t_191247c5343a14 1-74
+apps/api/test/payments.test.ts
+  s_3d078232b23289::t_31f24e2a879063 1-117
+docker-compose.test.yml
+  s_3d078232b23289::t_d57832fdbf2edf 23
+features/F4-gateway/contract.md
+  s_3d078232b23289::t_ae2cffbbf957fb 1-96
+features/F4-gateway/plan.md
+  s_3d078232b23289::t_06a386b8541561 1-41
+features/F4-gateway/reports/report-1.md
+  s_3d078232b23289::t_c81caf2fe32792 1-134
+features/F4-gateway/spec.md
+  s_3d078232b23289::t_6ce684ba1bd526 1-102
+apps/api/src/app.ts
+  s_3d078232b23289::t_d87c82a91ca62f 5,12
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "4c7995d87a6a6626c62652bbb089bb1895c13faf",
+  "prompts": {},
+  "sessions": {
+    "s_3d078232b23289": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "9443793f-dfbb-459f-9fd3-30602d0928bd",
+        "model": "deepseek-v4-pro-claude"
+      },
+      "human_author": "Carolina Marques <carolina.marques@192.168.0.9>"
+    }
+  }
+}
