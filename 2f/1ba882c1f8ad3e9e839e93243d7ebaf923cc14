@@ -1,0 +1,25 @@
+apps/api/test/auth.test.ts
+  s_3d078232b23289::t_395f93840af90a 1-283
+apps/api/src/middleware/auth.ts
+  s_3d078232b23289::t_29a77af2eb23ec 38-39,46-47
+  s_3d078232b23289::t_c924967ce5fa3c 62-63,66-67
+  s_3d078232b23289::t_7eeeee739afd09 78,86-89,92
+  s_3d078232b23289::t_944cbeac250646 82-83,94-95,98-99
+  s_3d078232b23289::t_04241d0b5104ad 84-85
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "2f1ba882c1f8ad3e9e839e93243d7ebaf923cc14",
+  "prompts": {},
+  "sessions": {
+    "s_3d078232b23289": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "9443793f-dfbb-459f-9fd3-30602d0928bd",
+        "model": "deepseek-v4-pro-claude"
+      },
+      "human_author": "Carolina Marques <carolina.marques@192.168.0.9>"
+    }
+  }
+}
