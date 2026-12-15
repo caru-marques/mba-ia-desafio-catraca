@@ -1,0 +1,27 @@
+README.md
+  s_a3c8ae707662dc::t_68d26c9a97c880 5
+  s_a3c8ae707662dc::t_c9a541bc4de05b 19-30
+PLANO.md
+  s_a3c8ae707662dc::t_402c663e617cf8 127
+  s_a3c8ae707662dc::t_b86a4ec03ece7b 128
+  s_a3c8ae707662dc::t_007f1a1df806b5 123
+  s_a3c8ae707662dc::t_8887db60073cf7 126
+  s_a3c8ae707662dc::t_4fcf9a4f8367b5 125
+  s_a3c8ae707662dc::t_caa77b188c5e34 124
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "28aea9e8b77c79135812ea2440ed6ada866583b9",
+  "prompts": {},
+  "sessions": {
+    "s_a3c8ae707662dc": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "866c44fa-fcba-4551-9ac0-f9953954798a",
+        "model": "deepseek-v4-pro-claude"
+      },
+      "human_author": "Carolina Marques <carolina.marques@192.168.0.9>"
+    }
+  }
+}
