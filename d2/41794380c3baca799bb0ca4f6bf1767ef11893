@@ -1,0 +1,34 @@
+apps/api/src/routes/dashboard.ts
+  s_ad639382045206::t_3f6e9e67fff172 1-24
+apps/api/src/lib/dashboard.ts
+  s_ad639382045206::t_3f6e9e67fff172 1-71
+features/F8-dashboard/plan.md
+  s_ad639382045206::t_3f6e9e67fff172 1-39
+apps/api/src/app.ts
+  s_ad639382045206::t_3f6e9e67fff172 10,22
+apps/web/src/pages/EventManage.tsx
+  s_ad639382045206::t_03ac4f721fa487 293
+  s_ad639382045206::t_3f6e9e67fff172 18-26,40,51,61-71,96,115,128,294-306
+features/F8-dashboard/contract.md
+  s_ad639382045206::t_3f6e9e67fff172 1-97
+apps/api/test/dashboard.test.ts
+  s_ad639382045206::t_3f6e9e67fff172 1-181
+features/F8-dashboard/spec.md
+  s_ad639382045206::t_3f6e9e67fff172 1-79
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "d241794380c3baca799bb0ca4f6bf1767ef11893",
+  "prompts": {},
+  "sessions": {
+    "s_ad639382045206": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "122b5688-d934-4d5a-ac0e-b75a66b2279f",
+        "model": "deepseek-v4-pro-claude"
+      },
+      "human_author": "Carolina Marques <carolina.marques@192.168.0.9>"
+    }
+  }
+}
