@@ -1,0 +1,29 @@
+apps/api/src/routes/checkin.ts
+  s_ad639382045206::t_2335376bde9f16 1-34
+apps/api/test/checkin.test.ts
+  s_ad639382045206::t_9331a36eab9744 1-220
+apps/web/src/pages/EventManage.tsx
+  s_ad639382045206::t_70ae69da8b129f 248-267,269
+  s_ad639382045206::t_ac01561f697d84 109-124
+  s_ad639382045206::t_2b0c81faf197ab 29-30
+apps/api/src/lib/checkin.ts
+  s_ad639382045206::t_b9ea5089187335 1-66
+apps/api/src/app.ts
+  s_ad639382045206::t_d56daaf5c20f67 8,18
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "f9cb1884eca58b51043eea148631f4ac6c673304",
+  "prompts": {},
+  "sessions": {
+    "s_ad639382045206": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "122b5688-d934-4d5a-ac0e-b75a66b2279f",
+        "model": "deepseek-v4-pro-claude"
+      },
+      "human_author": "Carolina Marques <carolina.marques@192.168.0.9>"
+    }
+  }
+}
