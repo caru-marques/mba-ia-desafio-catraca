@@ -1,0 +1,37 @@
+apps/api/src/lib/tickets.ts
+  s_b2386c1ee1dce5::t_98f6d7a33d18a0 5
+  s_b2386c1ee1dce5::t_90ac3644cf0ea5 222-227,233-238
+apps/api/src/routes/events.ts
+  s_b2386c1ee1dce5::t_e00678f519983a 16
+  s_b2386c1ee1dce5::t_94e92cdba13298 179-180,186-193
+apps/api/test/cancellation.test.ts
+  s_b2386c1ee1dce5::t_7e9056edcbc722 1-266
+features/F7-cancellation/plan.md
+  s_b2386c1ee1dce5::t_73bed72b3089f5 1-41
+PLANO.md
+  s_b2386c1ee1dce5::t_b8524d6c41d905 158
+features/F7-cancellation/contract.md
+  s_b2386c1ee1dce5::t_b35ab74f6f5acb 1-170
+features/F7-cancellation/spec.md
+  s_b2386c1ee1dce5::t_e20100e8889b8e 1-106
+apps/api/src/lib/cancellation.ts
+  s_b2386c1ee1dce5::t_22ccd28276a077 1-65
+apps/api/src/lib/events.ts
+  s_b2386c1ee1dce5::t_de15d030342dfb 55
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "7b828b73fd699fc9939d46afeec15192603029f1",
+  "prompts": {},
+  "sessions": {
+    "s_b2386c1ee1dce5": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "e7507a3e-ace0-4dc9-a93d-4315a5fbb3bd",
+        "model": "deepseek-v4-pro-claude"
+      },
+      "human_author": "Carolina Marques <carolina.marques@192.168.0.9>"
+    }
+  }
+}
