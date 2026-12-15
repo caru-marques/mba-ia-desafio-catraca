@@ -156,7 +156,7 @@ F4 ──► F7
 ### Fase 7 — Wave 5 (F7 Cancelamento)
 
 - [x] spec, plan, contract (cancelar evento publicado, irreversível, transições R11, ignorar resposta tardia do gateway).
-- [ ] Implementar em branch, avaliar por agente separado, corrigir, PR, merge.
+- [x] Implementar em branch, avaliar por agente separado, corrigir, PR, merge.
 
 ### Fase 8 — Estado, relatórios e README
 
