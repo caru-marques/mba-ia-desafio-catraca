@@ -1,0 +1,23 @@
+apps/api/src/app.ts
+  s_3d078232b23289::t_8927e8086a9cc4 4,10
+apps/api/src/routes/payments.ts
+  s_3d078232b23289::t_9bedd80c95caac 1-39
+apps/api/src/lib/payments.ts
+  s_3d078232b23289::t_45ba26e28b3bb5 1-111
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "3a0d84ae1b207401ac038e341fcf4a665a3c4aa7",
+  "prompts": {},
+  "sessions": {
+    "s_3d078232b23289": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "9443793f-dfbb-459f-9fd3-30602d0928bd",
+        "model": "deepseek-v4-pro-claude"
+      },
+      "human_author": "Carolina Marques <carolina.marques@192.168.0.9>"
+    }
+  }
+}
