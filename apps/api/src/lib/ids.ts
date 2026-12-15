@@ -16,6 +16,10 @@ export function newEventId(): string {
   return `evt_${randomString(BASE36, 6)}`;
 }
 
+export function newUserId(): string {
+  return `usr_${randomString(BASE36, 10)}`;
+}
+
 export function newTicketId(): string {
   return `tkt_${randomString(BASE36, 6)}`;
 }
