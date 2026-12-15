@@ -37,8 +37,10 @@ E o callback devolve o mesmo `approved` (entrega assíncrona, ver §F4-4).
 ```bash
 curl -s -X POST http://localhost:3002/charge \
   -H 'Content-Type: application/json' \
-  -d '{"ticketId":"tkt_man_1","cardNumber":"4000000000000001","callbackUrl":"http://localhost:3001/internal/gateway/callback"}'
+  -d '{"ticketId":"tkt_man_1","cardNumber":"4000000000000001","callbackUrl":"http://api:3001/internal/gateway/callback"}'
 ```
+
+> **Nota sobre `callbackUrl`:** o gateway roda em container; `localhost` ali aponta para o próprio gateway. Use o nome de serviço do compose `http://api:3001` (a api) para o callback ser alcançável a partir do gateway. Para só observar o `202`/`delayMs`, o valor de `callbackUrl` é irrelevante, desde que presente.
 
 **Efeito observável / saída esperada:** `HTTP 202` com `accepted:true` e `delayMs` dentro da janela da regra:
 
@@ -56,7 +58,7 @@ Repetir para os demais finais. (O `delayMs` do `202` e o atraso efetivo do callb
 
 **Pré-condição:** `make up`.
 
-**Comando:** o mesmo `POST /charge` do item F4-2 com `callbackUrl` apontando para a api.
+**Comando:** o mesmo `POST /charge` do item F4-2 com `callbackUrl` apontando para a api no nome de serviço do compose (`http://api:3001/internal/gateway/callback`).
 
 **Efeito observável / saída esperada:** o gateway entrega `POST {ticketId, approved}` no callback **dentro da janela** (2–5 s para `0001`/`0002`/outro; 30–40 s para `0003`/`0004`). Evidência: os logs do gateway (`docker compose logs gateway`) mostram `[gateway] callback tkt_man_1 approved=true -> 200`, com o carimbo de tempo dentro da janela medida a partir da chamada.
 
