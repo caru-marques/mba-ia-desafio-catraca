@@ -9,11 +9,7 @@ import {
 } from '../lib/auth';
 import { newUserId } from '../lib/ids';
 import { findUserByEmail, findUserById, toPublicUser } from '../lib/users';
-import {
-  authenticate,
-  requireEventOwner,
-  requireOrganizer,
-} from '../middleware/auth';
+import { authenticate, requireOrganizer } from '../middleware/auth';
 
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 const MIN_PASSWORD_LENGTH = 6;
@@ -117,15 +113,6 @@ export async function authRoutes(app: FastifyInstance): Promise<void> {
         return reply.code(401).send({ error: 'unauthorized' });
       }
       return { user: toPublicUser(user) };
-    },
-  );
-
-  app.get(
-    '/organizer/events/:eventId',
-    { preHandler: [authenticate, requireOrganizer, requireEventOwner] },
-    async (request) => {
-      const event = request.event!;
-      return { event: { id: event.id, name: event.name, status: event.status } };
     },
   );
 }

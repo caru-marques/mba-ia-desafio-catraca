@@ -1,8 +1,25 @@
+import { EventManage } from './pages/EventManage';
+import { Login } from './pages/Login';
+import { Organizer } from './pages/Organizer';
+import { Storefront } from './pages/Storefront';
+import { usePath } from './router';
+import { SessionProvider } from './session';
+
 export default function App() {
   return (
-    <main className="shell">
-      <h1>Catraca</h1>
-      <p>Skeleton do frontend — as features chegam nas próximas ondas.</p>
-    </main>
+    <SessionProvider>
+      <Router />
+    </SessionProvider>
   );
+}
+
+function Router() {
+  const path = usePath();
+
+  if (path === '/login') return <Login />;
+  if (path === '/manage') return <Organizer />;
+  if (path.startsWith('/manage/')) {
+    return <EventManage eventId={path.slice('/manage/'.length)} />;
+  }
+  return <Storefront />;
 }

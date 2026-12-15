@@ -1,6 +1,6 @@
 import { FastifyReply, FastifyRequest } from 'fastify';
-import { pool } from '../db';
 import { COOKIE_NAME, TokenPayload, verifyToken } from '../lib/auth';
+import { EventRow, findEventById } from '../lib/events';
 
 declare module 'fastify' {
   interface FastifyRequest {
@@ -9,20 +9,6 @@ declare module 'fastify' {
     /** Evento carregado por `requireEventOwner`. */
     event?: EventRow;
   }
-}
-
-export interface EventRow {
-  id: string;
-  organizer_id: string;
-  name: string;
-  starts_at: Date;
-  location: string;
-  capacity: number;
-  price_cents: number;
-  status: 'draft' | 'published' | 'cancelled';
-  created_at: Date;
-  published_at: Date | null;
-  cancelled_at: Date | null;
 }
 
 /**
@@ -100,12 +86,4 @@ export async function requireEventOwner(
   }
 
   request.event = event;
-}
-
-export async function findEventById(eventId: string): Promise<EventRow | null> {
-  const { rows } = await pool.query<EventRow>(
-    'SELECT * FROM events WHERE id = $1',
-    [eventId],
-  );
-  return rows[0] ?? null;
 }

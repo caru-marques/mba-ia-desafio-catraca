@@ -129,16 +129,16 @@ F4 ──► F7
 
 ### Fase 3 — Wave 1 (F1 + F4) em paralelo
 
-- [ ] F1: spec, plan, contract (auth/sessão, conta participante, escopo organizador).
-- [ ] F4: spec, plan, contract (gateway simulado + callback, regras do cartão, atraso configurável).
-- [ ] Implementar F1 e F4 em **branches/worktrees separados, simultaneamente**.
-- [ ] Avaliar F1 e F4 por agentes **separados** dos implementadores (contexto vazio), gerando `report.md`.
-- [ ] Corrigir reprovações, reavaliar até aprovar; abrir PRs e integrar à main.
-- [ ] Provar paralelismo: 1º commit de cada PR anterior ao último commit do outro.
+- [x] F1: spec, plan, contract (auth/sessão, conta participante, escopo organizador).
+- [x] F4: spec, plan, contract (gateway simulado + callback, regras do cartão, atraso configurável).
+- [x] Implementar F1 e F4 em **branches/worktrees separados, simultaneamente**.
+- [x] Avaliar F1 e F4 por agentes **separados** dos implementadores (contexto vazio), gerando `report.md`.
+- [x] Corrigir reprovações, reavaliar até aprovar; abrir PRs e integrar à main.
+- [x] Provar paralelismo: 1º commit de cada PR anterior ao último commit do outro.
 
 ### Fase 4 — Wave 2 (F2 Eventos)
 
-- [ ] spec, plan, contract (CRUD, rascunho/publicar/cancelar, validações R01–R03, página de gestão R04).
+- [x] spec, plan, contract (CRUD, rascunho/publicar/cancelar, validações R01–R03, página de gestão R04).
 - [ ] Implementar em branch, avaliar por agente separado, corrigir, PR, merge.
 
 ### Fase 5 — Wave 3 (F3 Ingressos e Compras)
