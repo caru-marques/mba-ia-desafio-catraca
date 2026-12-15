@@ -1,0 +1,19 @@
+features/F7-cancellation/reports/report-1.md
+  s_b2386c1ee1dce5::t_ef165243ec98fe 1-163
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "4b3308eb2a556a9042ca96eadb0ed9d102e7d467",
+  "prompts": {},
+  "sessions": {
+    "s_b2386c1ee1dce5": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "e7507a3e-ace0-4dc9-a93d-4315a5fbb3bd",
+        "model": "unknown"
+      },
+      "human_author": "Carolina Marques <carolina.marques@192.168.0.9>"
+    }
+  }
+}
