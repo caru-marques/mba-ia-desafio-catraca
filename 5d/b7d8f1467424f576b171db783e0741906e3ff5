@@ -1,0 +1,19 @@
+features/F2-events/reports/report-1.md
+  s_d1b8d8f1b94192::t_311b2afe4de144 1-331
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "5db7d8f1467424f576b171db783e0741906e3ff5",
+  "prompts": {},
+  "sessions": {
+    "s_d1b8d8f1b94192": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "3765b054-c57c-4d9d-ab8a-1fc1de7431c4",
+        "model": "deepseek-v4-pro-claude"
+      },
+      "human_author": "Carolina Marques <carolina.marques@192.168.0.9>"
+    }
+  }
+}
