@@ -26,6 +26,8 @@ export function EventManage({ eventId }: { eventId: string }) {
   const [location, setLocation] = useState('');
   const [capacity, setCapacity] = useState('');
   const [price, setPrice] = useState('');
+  const [checkinCode, setCheckinCode] = useState('');
+  const [checkinMessage, setCheckinMessage] = useState('');
 
   async function load() {
     try {
@@ -101,6 +103,22 @@ export function EventManage({ eventId }: { eventId: string }) {
       setMessage('Evento cancelado.');
     } catch {
       setError('Transição inválida.');
+    }
+  }
+
+  async function onCheckIn(e: FormEvent) {
+    e.preventDefault();
+    setError('');
+    setCheckinMessage('');
+    try {
+      const res = await post<{ message: string }>(
+        `/organizer/events/${eventId}/check-in`,
+        { code: checkinCode },
+      );
+      setCheckinMessage(res.message);
+      setCheckinCode('');
+    } catch {
+      setError('Erro ao validar o ingresso.');
     }
   }
 
@@ -227,8 +245,28 @@ export function EventManage({ eventId }: { eventId: string }) {
         )}
       </section>
 
+      <section>
+        <h3>Check-in</h3>
+        {event.status === 'cancelled' ? (
+          <p>Evento cancelado</p>
+        ) : (
+          <form className="form" onSubmit={onCheckIn}>
+            <label>
+              Código do ingresso
+              <input
+                value={checkinCode}
+                onChange={(e) => setCheckinCode(e.target.value)}
+                required
+              />
+            </label>
+            <button type="submit">Validar entrada</button>
+          </form>
+        )}
+        {checkinMessage && <p className="checkin-message">{checkinMessage}</p>}
+      </section>
+
       <section className="placeholder">
-        <p>Check-in e painel chegam nas próximas fases (F6/F8).</p>
+        <p>Painel chega na próxima fase (F8).</p>
       </section>
     </main>
   );

@@ -6,6 +6,7 @@ import { paymentRoutes } from './routes/payments';
 import { eventRoutes } from './routes/events';
 import { ticketRoutes } from './routes/tickets';
 import { partnerRoutes } from './routes/partner';
+import { checkinRoutes } from './routes/checkin';
 
 export function buildApp(): FastifyInstance {
   const app = Fastify({ logger: true });
@@ -16,5 +17,6 @@ export function buildApp(): FastifyInstance {
   app.register(paymentRoutes);
   app.register(ticketRoutes);
   app.register(partnerRoutes);
+  app.register(checkinRoutes);
   return app;
 }
