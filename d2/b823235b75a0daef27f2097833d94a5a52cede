@@ -1,0 +1,23 @@
+apps/api/test/gateway.integration.test.ts
+  s_3d078232b23289::t_b667cb6121c040 1-74
+docker-compose.test.yml
+  s_3d078232b23289::t_f6ed18475037ba 23
+apps/api/test/payments.test.ts
+  s_3d078232b23289::t_442a99a176f3c1 1-117
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "d2b823235b75a0daef27f2097833d94a5a52cede",
+  "prompts": {},
+  "sessions": {
+    "s_3d078232b23289": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "9443793f-dfbb-459f-9fd3-30602d0928bd",
+        "model": "deepseek-v4-pro-claude"
+      },
+      "human_author": "Carolina Marques <carolina.marques@192.168.0.9>"
+    }
+  }
+}
