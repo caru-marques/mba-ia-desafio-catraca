@@ -144,7 +144,7 @@ F4 ──► F7
 ### Fase 5 — Wave 3 (F3 Ingressos e Compras)
 
 - [x] spec, plan, contract (compra, vaga, pending/confirmed/declined, código único, "Meus ingressos", **R07 concorrência**).
-- [ ] Implementar em branch, avaliar por agente separado (inclui teste de 30 compras simultâneas → 5×202/25×409), corrigir, PR, merge.
+- [x] Implementar em branch, avaliar por agente separado (inclui teste de 30 compras simultâneas → 5×202/25×409), corrigir, PR, merge.
 
 ### Fase 6 — Wave 4 (F5 + F6 + F8) em paralelo
 
