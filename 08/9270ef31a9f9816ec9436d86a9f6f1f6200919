@@ -1,0 +1,106 @@
+apps/web/index.html
+  s_afd5f095ee2fea::t_b173b74bd1e838 1-12
+scripts/wait-for-api.sh
+  s_afd5f095ee2fea::t_9dab6d82498a13 1-13
+apps/api/Dockerfile
+  s_afd5f095ee2fea::t_dcc63ca2f4d145 13-22
+  s_afd5f095ee2fea::t_a5561d77d00382 1-12,23-32
+docker-compose.test.yml
+  s_afd5f095ee2fea::t_fa8209ec10a2f2 1-2
+  s_afd5f095ee2fea::t_d82387ecb59242 23
+  s_afd5f095ee2fea::t_8ef55adec8dd08 3-22,24-38
+apps/web/src/App.tsx
+  s_afd5f095ee2fea::t_70fbdf46ed77a2 1-8
+apps/web/tsconfig.json
+  s_afd5f095ee2fea::t_9f12c3e3a565a2 1-16
+apps/gateway/Dockerfile
+  s_afd5f095ee2fea::t_c634c25a5c79fc 1-6
+apps/api/src/lib/auth.ts
+  s_afd5f095ee2fea::t_fb9b0e280bb51f 1-32
+apps/web/nginx.conf
+  s_afd5f095ee2fea::t_fe190895efd2ef 1-9
+CLAUDE.md
+  s_afd5f095ee2fea::t_96573429f80a5a 1-10
+apps/gateway/package.json
+  s_afd5f095ee2fea::t_ecc59572220663 1-8
+README.md
+  s_08e015df35f8ed::t_703ae1ef790160 1-18
+AGENTS.md
+  s_afd5f095ee2fea::t_08e6fd03f7bfec 1-49
+apps/web/Dockerfile
+  s_afd5f095ee2fea::t_bc623dbfaa8598 1-11
+apps/web/src/main.tsx
+  s_afd5f095ee2fea::t_97114a25eaf944 1-10
+Makefile
+  s_afd5f095ee2fea::t_9047d9ddfd829b 1,4-27
+  s_afd5f095ee2fea::t_01da82a752782d 2-3
+apps/web/package.json
+  s_afd5f095ee2fea::t_1230123daf6fbd 1-19
+apps/api/src/lib/ids.ts
+  s_afd5f095ee2fea::t_463bc9abba4083 1-30
+apps/web/src/index.css
+  s_afd5f095ee2fea::t_dabaeb7d87babb 1-19
+docker-compose.yml
+  s_afd5f095ee2fea::t_c66bfdf80e18da 1-2
+  s_afd5f095ee2fea::t_b7e63df77114be 3-22,24-56
+  s_afd5f095ee2fea::t_7f1fc62a83aa89 23
+apps/gateway/src/server.js
+  s_afd5f095ee2fea::t_edc2ff9e6814f4 1-119
+apps/api/src/db.ts
+  s_afd5f095ee2fea::t_13177928b996ce 1-7
+apps/api/scripts/migrate.js
+  s_afd5f095ee2fea::t_ca69adc23157aa 1-51
+apps/api/src/app.ts
+  s_afd5f095ee2fea::t_329eabcdf5ab54 1-10
+apps/api/package.json
+  s_afd5f095ee2fea::t_5f0bd47fcca5ef 1-26
+apps/api/tsconfig.json
+  s_afd5f095ee2fea::t_fbaa36a5e8c435 1-16
+apps/api/src/config.ts
+  s_afd5f095ee2fea::t_811818047b8c44 1-11
+apps/api/test/ids.test.ts
+  s_afd5f095ee2fea::t_c4e7587593e949 1-27
+PLANO.md
+  s_08e015df35f8ed::t_4c0daa70ba8dfc 109-112
+  s_afd5f095ee2fea::t_d2fa0ab78996c8 1-108,113-183
+package.json
+  s_afd5f095ee2fea::t_3e1ef3b1099a43 1-12
+apps/api/migrations/001_init.sql
+  s_afd5f095ee2fea::t_b4e778d2c72aa5 1-39
+apps/api/scripts/seed.js
+  s_afd5f095ee2fea::t_48a5a449165547 1-33
+apps/web/vite.config.ts
+  s_afd5f095ee2fea::t_136bac6929dd61 1-9
+apps/api/src/server.ts
+  s_afd5f095ee2fea::t_037700d5dab385 1-12
+apps/api/src/routes/health.ts
+  s_afd5f095ee2fea::t_ce9fc8f4e280bd 1-19
+.gitignore
+  s_afd5f095ee2fea::t_de66d0db8f1534 1-24
+specific.md
+  s_afd5f095ee2fea::t_60e1be9516a80c 1-299
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "089270ef31a9f9816ec9436d86a9f6f1f6200919",
+  "prompts": {},
+  "sessions": {
+    "s_08e015df35f8ed": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "ee11d943-4657-4410-919a-1f9df88692dc",
+        "model": "deepseek-v4-pro-claude"
+      },
+      "human_author": "Carolina Marques <carolina.marques@192.168.0.9>"
+    },
+    "s_afd5f095ee2fea": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "e754b1c7-1508-49dc-b762-4db63c986538",
+        "model": "deepseek-v4-pro-claude"
+      },
+      "human_author": "Carolina Marques <carolina.marques@192.168.0.9>"
+    }
+  }
+}
