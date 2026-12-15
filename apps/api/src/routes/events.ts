@@ -5,7 +5,6 @@ import {
   requireOrganizer,
 } from '../middleware/auth';
 import {
-  cancelEventRow,
   countOccupiedSeats,
   EventUpdate,
   insertEvent,
@@ -14,6 +13,7 @@ import {
   toPublicEvent,
   updateEventRow,
 } from '../lib/events';
+import { cancelEvent, EventNotCancellableError } from '../lib/cancellation';
 import { listPublishedEventsWithAvailability } from '../lib/tickets';
 
 function isNonEmptyString(value: unknown): value is string {
@@ -176,17 +176,22 @@ export async function eventRoutes(app: FastifyInstance): Promise<void> {
     },
   );
 
-  // Cancelar: somente publicado → cancelado (nível de evento; F7 transiciona ingressos).
+  // Cancelar: somente publicado → cancelado. F7 transiciona os ingressos na
+  // mesma operação (cancelamento atômico) e mapeia a não-cancelabilidade a 409.
   app.post(
     '/organizer/events/:eventId/cancel',
     { preHandler: [authenticate, requireOrganizer, requireEventOwner] },
     async (request, reply) => {
       const event = request.event!;
-      if (event.status !== 'published') {
-        return reply.code(409).send({ error: 'invalid_transition' });
+      try {
+        const cancelled = await cancelEvent(event.id);
+        return { event: toPublicEvent(cancelled) };
+      } catch (err) {
+        if (err instanceof EventNotCancellableError) {
+          return reply.code(409).send({ error: 'invalid_transition' });
+        }
+        throw err;
       }
-      const cancelled = await cancelEventRow(event.id);
-      return { event: toPublicEvent(cancelled) };
     },
   );
 }
