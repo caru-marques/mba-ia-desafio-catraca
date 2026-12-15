@@ -1,0 +1,23 @@
+features/F1-auth/spec.md
+  s_3d078232b23289::t_15e21cdd6499f7 1-59
+features/F1-auth/contract.md
+  s_3d078232b23289::t_372f3e02e15acc 1-125
+features/F1-auth/plan.md
+  s_3d078232b23289::t_0e564f54672271 1-14
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "8f031cbae167a4a71c21902bbcd84b2ea988fa5c",
+  "prompts": {},
+  "sessions": {
+    "s_3d078232b23289": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "9443793f-dfbb-459f-9fd3-30602d0928bd",
+        "model": "deepseek-v4-pro-claude"
+      },
+      "human_author": "Carolina Marques <carolina.marques@192.168.0.9>"
+    }
+  }
+}
