@@ -36,8 +36,8 @@
 
 ## Etapa 6 — Avaliação independente (agente separado)
 
-- [ ] Avaliar contra `contract.md` por agente de contexto vazio, gerando `reports/*.md` (nunca editado pós-commit).
-- [ ] Corrigir reprovações, reavaliar até aprovar; abrir PR e integrar à `main`.
+- [x] Avaliar contra `contract.md` por agente de contexto vazio, gerando `reports/*.md` (nunca editado pós-commit).
+- [x] Corrigir reprovações, reavaliar até aprovar; abrir PR e integrar à `main`.
 
 ## Fora do escopo de F2
 

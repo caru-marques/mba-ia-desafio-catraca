@@ -139,7 +139,7 @@ F4 ──► F7
 ### Fase 4 — Wave 2 (F2 Eventos)
 
 - [x] spec, plan, contract (CRUD, rascunho/publicar/cancelar, validações R01–R03, página de gestão R04).
-- [ ] Implementar em branch, avaliar por agente separado, corrigir, PR, merge.
+- [x] Implementar em branch, avaliar por agente separado, corrigir, PR, merge.
 
 ### Fase 5 — Wave 3 (F3 Ingressos e Compras)
 
