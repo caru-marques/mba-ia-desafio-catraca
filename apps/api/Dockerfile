@@ -13,6 +13,7 @@ RUN npm run build
 # ---- test (target usado pelos gates) ----
 FROM base AS test
 COPY tsconfig.json ./
+COPY vitest.config.ts ./
 COPY src ./src
 COPY scripts ./scripts
 COPY migrations ./migrations
