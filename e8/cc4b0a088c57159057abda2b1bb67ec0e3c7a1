@@ -1,0 +1,21 @@
+features/F4-gateway/contract.md
+  s_3d078232b23289::t_4d2986b366a238 61
+  s_3d078232b23289::t_c6308cbdd5d2c5 40,43
+  s_3d078232b23289::t_c9c23ec2126008 44
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "e8cc4b0a088c57159057abda2b1bb67ec0e3c7a1",
+  "prompts": {},
+  "sessions": {
+    "s_3d078232b23289": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "9443793f-dfbb-459f-9fd3-30602d0928bd",
+        "model": "deepseek-v4-pro-claude"
+      },
+      "human_author": "Carolina Marques <carolina.marques@192.168.0.9>"
+    }
+  }
+}
