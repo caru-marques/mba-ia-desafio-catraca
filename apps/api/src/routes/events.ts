@@ -10,11 +10,11 @@ import {
   EventUpdate,
   insertEvent,
   listOrganizerEvents,
-  listPublishedEvents,
   publishEventRow,
   toPublicEvent,
   updateEventRow,
 } from '../lib/events';
+import { listPublishedEventsWithAvailability } from '../lib/tickets';
 
 function isNonEmptyString(value: unknown): value is string {
   return typeof value === 'string' && value.trim().length > 0;
@@ -43,10 +43,10 @@ function parsePriceCents(value: unknown): number | null {
 }
 
 export async function eventRoutes(app: FastifyInstance): Promise<void> {
-  // Vitrine (pública): somente publicados e não cancelados — R02.
+  // Vitrine (pública): somente publicados e não cancelados — R02; inclui vagas (F3).
   app.get('/events', async () => {
-    const events = await listPublishedEvents();
-    return { events: events.map(toPublicEvent) };
+    const events = await listPublishedEventsWithAvailability();
+    return { events };
   });
 
   // Criação: nasce rascunho — R01/R02.

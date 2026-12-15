@@ -4,6 +4,7 @@ import { healthRoutes } from './routes/health';
 import { authRoutes } from './routes/auth';
 import { paymentRoutes } from './routes/payments';
 import { eventRoutes } from './routes/events';
+import { ticketRoutes } from './routes/tickets';
 
 export function buildApp(): FastifyInstance {
   const app = Fastify({ logger: true });
@@ -12,5 +13,6 @@ export function buildApp(): FastifyInstance {
   app.register(authRoutes);
   app.register(eventRoutes);
   app.register(paymentRoutes);
+  app.register(ticketRoutes);
   return app;
 }
