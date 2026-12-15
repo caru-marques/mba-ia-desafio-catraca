@@ -1,0 +1,27 @@
+apps/api/src/lib/users.ts
+  s_3d078232b23289::t_f4c10c716ee272 1-45
+apps/api/src/app.ts
+  s_3d078232b23289::t_68f99b19c8dda3 4,10
+apps/api/src/middleware/auth.ts
+  s_3d078232b23289::t_66926a3670be65 1-98
+apps/api/src/routes/auth.ts
+  s_3d078232b23289::t_8dd5e138c77d40 1-131
+apps/api/src/lib/ids.ts
+  s_3d078232b23289::t_f3cc2ce2f88e5e 19-22
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "76949d2c1a0669383f63b5d5dcbc18997e311949",
+  "prompts": {},
+  "sessions": {
+    "s_3d078232b23289": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "9443793f-dfbb-459f-9fd3-30602d0928bd",
+        "model": "deepseek-v4-pro-claude"
+      },
+      "human_author": "Carolina Marques <carolina.marques@192.168.0.9>"
+    }
+  }
+}
