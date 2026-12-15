@@ -113,10 +113,10 @@ F4 ──► F7
 
 ### Fase 1 — PRD (`docs/PRD.md`)
 
-- [ ] Escrever PRD com **8 features** (ID, provides, consumes), grafo de dependências e waves (W1 e W4 paralelas).
-- [ ] Critérios de aceite por feature + **cross-feature** para cada dependência.
-- [ ] Citar cada regra **R01–R13** em pelo menos um critério.
-- [ ] Seção **fora de escopo**.
+- [x] Escrever PRD com **8 features** (ID, provides, consumes), grafo de dependências e waves (W1 e W4 paralelas).
+- [x] Critérios de aceite por feature + **cross-feature** para cada dependência.
+- [x] Citar cada regra **R01–R13** em pelo menos um critério.
+- [x] Seção **fora de escopo**.
 
 ### Fase 2 — Harness mínimo
 
