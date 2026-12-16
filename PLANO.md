@@ -166,9 +166,9 @@ F4 ──► F7
 
 ### Fase 9 — Validação final (Fluxo do avaliador)
 
-- [ ] Rodar o **fluxo completo (passos 1–17) contra a main, a partir de clone limpo**.
-- [ ] Repetir a rajada de concorrência do passo 15 em eventos novos (várias vezes) antes de confiar.
-- [ ] `make gates` passa; `make down`; `make up` de novo sem erro e com seed ok.
+- [x] Rodar o **fluxo completo (passos 1–17) contra a main, a partir de clone limpo**.
+- [x] Repetir a rajada de concorrência do passo 15 em eventos novos (várias vezes) antes de confiar.
+- [x] `make gates` passa; `make down`; `make up` de novo sem erro e com seed ok.
 - [ ] Conferir artefatos contra os critérios de **Especificação**, **Avaliação e estado** e **Paralelismo e entrega**.
 - [ ] Publicar repositório **público** no GitHub com tudo na `main`.
 
