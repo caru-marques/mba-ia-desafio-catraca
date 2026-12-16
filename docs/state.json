@@ -1,0 +1,55 @@
+{
+  "project": "Catraca",
+  "description": "Arquivo de estado do projeto: status de cada feature e caminho do relatório de avaliação mais recente.",
+  "updatedAt": "2026-12-16",
+  "features": [
+    {
+      "id": "F1-auth",
+      "name": "Contas e Acesso",
+      "status": "concluida",
+      "latestReport": "features/F1-auth/reports/report-1.md"
+    },
+    {
+      "id": "F2-events",
+      "name": "Eventos",
+      "status": "concluida",
+      "latestReport": "features/F2-events/reports/report-1.md"
+    },
+    {
+      "id": "F3-tickets",
+      "name": "Ingressos e Compras",
+      "status": "concluida",
+      "latestReport": "features/F3-tickets/reports/report-1.md"
+    },
+    {
+      "id": "F4-gateway",
+      "name": "Gateway Simulado",
+      "status": "concluida",
+      "latestReport": "features/F4-gateway/reports/report-1.md"
+    },
+    {
+      "id": "F5-partner-api",
+      "name": "API de Parceiros",
+      "status": "concluida",
+      "latestReport": "features/F5-partner-api/reports/report-1.md"
+    },
+    {
+      "id": "F6-checkin",
+      "name": "Check-in",
+      "status": "concluida",
+      "latestReport": "features/F6-checkin/reports/report-1.md"
+    },
+    {
+      "id": "F7-cancellation",
+      "name": "Cancelamento",
+      "status": "concluida",
+      "latestReport": "features/F7-cancellation/reports/report-1.md"
+    },
+    {
+      "id": "F8-dashboard",
+      "name": "Painel",
+      "status": "concluida",
+      "latestReport": "features/F8-dashboard/reports/report-1.md"
+    }
+  ]
+}

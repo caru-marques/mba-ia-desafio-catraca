@@ -160,9 +160,9 @@ F4 ──► F7
 
 ### Fase 8 — Estado, relatórios e README
 
-- [ ] `docs/state.json`: todas as features `concluídas`, com caminho do relatório mais recente; todos os caminhos existem.
-- [ ] Verificar que **nenhum relatório** foi alterado após o commit que o criou (`git log --format="%h %ad" -- caminho`).
-- [ ] README completo: como rodar, endereços, credenciais, mapa dos artefatos, decisões, links dos PRs da wave paralela.
+- [x] `docs/state.json`: todas as features `concluídas`, com caminho do relatório mais recente; todos os caminhos existem.
+- [x] Verificar que **nenhum relatório** foi alterado após o commit que o criou (`git log --format="%h %ad" -- caminho`).
+- [x] README completo: como rodar, endereços, credenciais, mapa dos artefatos, decisões, links dos PRs da wave paralela.
 
 ### Fase 9 — Validação final (Fluxo do avaliador)
 
