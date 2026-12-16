@@ -1,0 +1,24 @@
+docs/state.json
+  s_2c3cd16fadaf2f::t_0179cc729a8309 1-55
+README.md
+  s_2c3cd16fadaf2f::t_b158f4e3809f0b 5,7,9-22,35-52,56-72
+  s_2c3cd16fadaf2f::t_814a43e86185ba 53-55
+PLANO.md
+  s_2c3cd16fadaf2f::t_6aca6adf7f44ef 163-165
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "7eca5b35013e38e442b8facc575a146a508a26c2",
+  "prompts": {},
+  "sessions": {
+    "s_2c3cd16fadaf2f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "693525ab-71d4-448e-9951-9eb4aff06176",
+        "model": "deepseek-v4-pro-claude"
+      },
+      "human_author": "Carolina Marques <carolina.marques@192.168.0.9>"
+    }
+  }
+}
